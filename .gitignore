@@ -1,0 +1,29 @@
+﻿# Секреты и локальное окружение
+.env
+.env.*
+!.env.example
+credentials.json
+*.pem
+*.key
+
+# Виртуальные окружения и Python-кэш
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Логи, временные и резервные файлы
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*~
+
+# Файлы редакторов
+.vscode/
+.idea/
